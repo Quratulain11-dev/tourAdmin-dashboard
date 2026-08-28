@@ -1,0 +1,169 @@
+<svg
+  width="512"
+  height="512"
+  viewBox="0 0 512 512"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Blue circular background -->
+  <circle
+    cx="256"
+    cy="256"
+    r="248"
+    fill="#0874D9"
+  />
+
+  <!-- Globe -->
+  <g
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="9"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+
+    <!-- Outer globe -->
+    <circle
+      cx="238"
+      cy="247"
+      r="111"
+    />
+
+    <!-- Vertical longitude -->
+    <path
+      d="M238 136
+         C195 165 181 204 181 247
+         C181 290 195 329 238 358"
+    />
+
+    <path
+      d="M238 136
+         C281 165 295 204 295 247
+         C295 290 281 329 238 358"
+    />
+
+    <!-- Central longitude -->
+    <path
+      d="M238 137 V357"
+    />
+
+    <!-- Horizontal latitude -->
+    <path
+      d="M131 247 H345"
+    />
+
+    <!-- Curved latitude -->
+    <path
+      d="M145 195
+         C176 214 205 222 238 222
+         C271 222 300 214 331 195"
+    />
+
+    <path
+      d="M145 299
+         C176 280 205 272 238 272
+         C271 272 300 280 331 299"
+    />
+
+  </g>
+
+  <!-- Simplified land masses -->
+  <g fill="#FFFFFF">
+
+    <!-- North America -->
+    <path
+      d="M164 173
+         L183 157
+         L204 151
+         L216 161
+         L207 175
+         L191 178
+         L183 191
+         L166 188
+         Z"
+    />
+
+    <!-- South America -->
+    <path
+      d="M201 232
+         L220 238
+         L226 257
+         L219 278
+         L210 301
+         L201 286
+         L203 267
+         L193 251
+         Z"
+    />
+
+    <!-- Europe -->
+    <path
+      d="M248 166
+         L265 159
+         L280 166
+         L275 178
+         L257 180
+         L247 174
+         Z"
+    />
+
+    <!-- Africa -->
+    <path
+      d="M255 188
+         L278 194
+         L287 215
+         L280 239
+         L268 258
+         L253 245
+         L248 219
+         Z"
+    />
+
+    <!-- Asia -->
+    <path
+      d="M282 167
+         L303 174
+         L321 188
+         L314 201
+         L294 198
+         L280 187
+         Z"
+    />
+
+  </g>
+
+  <!-- Magnifying glass -->
+  <g
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+
+    <!-- Magnifying glass circle -->
+    <circle
+      cx="286"
+      cy="269"
+      r="48"
+      stroke-width="12"
+      fill="#0874D9"
+    />
+
+    <!-- Handle -->
+    <path
+      d="M321 304 L363 347"
+      stroke-width="25"
+    />
+
+  </g>
+
+  <!-- Plus sign inside magnifying glass -->
+  <g
+    stroke="#FFFFFF"
+    stroke-width="10"
+    stroke-linecap="square"
+  >
+    <path d="M286 247 V291" />
+    <path d="M264 269 H308" />
+  </g>
+
+</svg>

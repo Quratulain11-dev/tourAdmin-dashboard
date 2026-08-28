@@ -1,0 +1,10 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#333333">
+    <!-- Bell top -->
+    <path d="M98 84H30L40 73V55C40 39.5 50.2 29 64 27V25C64 21.7 66.7 19 70 19C73.3 19 76 21.7 76 25V27C89.8 29 100 39.5 100 55V73L108 84H98Z"
+          transform="translate(-5 11)"/>
+
+    <!-- Bell clapper -->
+    <path d="M57 100C57.7 106 61 109 66 109C71 109 74.3 106 75 100H57Z"/>
+  </g>
+</svg>

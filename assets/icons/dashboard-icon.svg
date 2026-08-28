@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <!-- <rect width="128" height="128" fill="#2B3E55" /> -->
+
+  <!-- Top-left -->
+  <rect x="21" y="23" width="32" height="39" fill="#0875D1" />
+
+  <!-- Top-right -->
+  <rect x="61" y="23" width="32" height="24" fill="#0875D1" />
+
+  <!-- Bottom-left -->
+  <rect x="21" y="72" width="32" height="23" fill="#0875D1" />
+
+  <!-- Bottom-right -->
+  <rect x="61" y="54" width="32" height="41" fill="#0875D1" />
+</svg>

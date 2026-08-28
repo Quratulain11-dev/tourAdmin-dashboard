@@ -1,0 +1,37 @@
+<svg
+    width="128"
+    height="128"
+    viewBox="0 0 128 128"
+    xmlns="http://www.w3.org/2000/svg">
+
+    <!-- Buildings -->
+    <g fill="#006AD8">
+
+        <path d="M33 47H58V103H33V47Z"/>
+        <path d="M40 31H88V103H40V31Z"/>
+        <path d="M73 63H105V103H73V63Z"/>
+
+    </g>
+
+    <!-- Windows -->
+    <g fill="#FFFFFF">
+
+        <rect x="48" y="39" width="8" height="8"/>
+        <rect x="65" y="39" width="8" height="8"/>
+
+        <rect x="48" y="55" width="8" height="8"/>
+        <rect x="65" y="55" width="8" height="8"/>
+
+        <rect x="40" y="71" width="8" height="8"/>
+        <rect x="56" y="71" width="8" height="8"/>
+        <rect x="73" y="71" width="8" height="8"/>
+        <rect x="89" y="71" width="8" height="8"/>
+
+        <rect x="40" y="87" width="8" height="8"/>
+        <rect x="56" y="87" width="8" height="8"/>
+        <rect x="73" y="87" width="8" height="8"/>
+        <rect x="89" y="87" width="8" height="8"/>
+
+    </g>
+
+</svg>

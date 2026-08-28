@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* =========================
+   RESET
+========================= */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+    }
+
+    body {
+        font-family: "Roboto", Helvetica, Arial, sans-serif;
+        background-color: #f4f6f9;
+        color: #3e3432;
+    }
+
+
+    .dashboard {
+        width: 100%;
+        min-height: 100vh;
+
+        display: grid;
+        grid-template-columns: 260px 1fr;
+
+        background-color: #f4f6f9;
+    }
+
+
+    /* =========================
+   SIDEBAR
+========================= */
+
+    .sidebar {
+        width: 260px;
+        height: 100vh;
+
+        position: sticky;
+        top: 0;
+
+        display: flex;
+        flex-direction: column;
+
+        background-color: #2a2220;
+        color: #ffffff;
+
+        padding: 24px 16px;
+
+        overflow-y: auto;
+    }
+
+
+    /* =========================
+   DASHBOARD CONTENT
+========================= */
+
+    .dashboard-content {
+        min-width: 0;
+        min-height: 100vh;
+
+        display: flex;
+        flex-direction: column;
+    }
+
+
+    /* =========================
+   TOP HEADER
+========================= */
+
+    .top-header {
+        width: 100vw;
+        height: 72px;
+
+        flex-shrink: 0;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        /* justify-content: space-between; */
+
+        padding: 0 32px;
+
+        background-color: #500732;
+        position: fixed;
+        border-bottom: 1px solid #e5e7eb;
+        margin: 10px 0px;
+    }
+
+
+    /* =========================
+   MAIN CONTENT
+========================= */
+
+    .main-content {
+        width: 100%;
+        flex: 1;
+        /* padding: 32px; */
+        display: flex;
+        flex-direction: column;
+
+    }
+
+
+    /* =========================
+   COMMON CONTAINER
+========================= */
+
+    .container {
+        width: 100%;
+        max-width: 1440px;
+        margin: 0 auto;
+    }
+
+
+    /* =========================
+   RESPONSIVE
+========================= */
+
+    @media (max-width: 1024px) {
+
+        .dashboard {
+            grid-template-columns: 220px 1fr;
+        }
+
+        .sidebar {
+            width: 220px;
+        }
+
+        .top-header {
+            padding: 0 24px;
+        }
+
+        .main-content {
+            padding: 24px;
+        }
+    }
+
+
+    @media (max-width: 768px) {
+
+        .dashboard {
+            grid-template-columns: 1fr;
+        }
+
+        .sidebar {
+            width: 100%;
+            height: auto;
+
+            position: relative;
+        }
+
+        .top-header {
+            height: 64px;
+            padding: 0 20px;
+        }
+
+        .main-content {
+            padding: 20px;
+        }
+    }
+
+
+    @media (max-width: 480px) {
+
+        .top-header {
+            padding: 0 16px;
+        }
+
+        .main-content {
+            padding: 16px;
+        }
+    }
+</style>
+
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <!-- Logo -->
+            <!-- Navigation -->
+        </aside>
+
+        <div class="dashboard-content">
+
+            <header class="top-header">
+                <img src="assets/icons/building-icon.svg" alt="">
+                <img src="assets/icons/blue-palette-icon.svg" alt="">
+                <!-- Page title -->
+                <!-- Search -->
+                <!-- Notifications -->
+                <!-- Admin profile -->
+            </header>
+
+            <main class="main-content">
+                <div class="Breadcrumb" style="min-height: 100vh; background: #000;"></div>
+                <div class="Breadcrumb" style="min-height: 100vh; background: #f13535;"></div>
+                <div class="Breadcrumb" style="min-height: 100vh; background: #390574;"></div>
+                <div class="Breadcrumb" style="min-height: 100vh; background: #146d2b;">
+                </div>
+                <!-- Breadcrumb -->
+                <!-- Page heading -->
+                <!-- Filters / actions -->
+                <!-- Cards / tables / forms -->
+
+            </main>
+
+        </div>
+
+    </div>
+</body>
+
+</html>

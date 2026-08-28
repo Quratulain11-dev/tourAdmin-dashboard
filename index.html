@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TourAdmin</title>
+    <link rel="icon" type="icon" href="assets/images/tourism-logo.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="general.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/brands.min.css"
+        integrity="sha512-m0oLz1v7KqlXtoyxY2LmR11D1iUnjOykxdeLg2FjtwKwPW78NYG5/XETzS+KDekWZqZIRsQNhPwpQuxtOQ4+nw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <main>
+        <aside class="sidebar">
+
+            <!-- Logo -->
+            <div class="logo-section">
+                <span class="logo-icon"><img src="assets/icons/tour-icon.svg" width="35px" height="35px"
+                        alt="tour admin logo"></span>
+
+                <div class="logo-text">
+                    <h2>TourAdmin</h2>
+                    <p>Management System</p>
+                </div>
+            </div>
+            <hr>
+
+
+            <div class="sidebar-menu">
+                <div class="menu-section">
+                    <h3 class="menu-title">Main menu</h3>
+                    <ul>
+
+                        <li>
+                            <a href="index.html" class="nav-item active">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/dashboard-icon.svg" width="30px" height="30px">
+                                </span>
+                                <span class="nav-text"
+                                    style="color: white;  font-weight: 500; font-size: 1.01rem;">Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="staff-info.html" class="nav-item">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/people-icon.svg" width="30px" height="30px"
+                                        alt="people-icon">
+                                </span>
+                                <span class="nav-text">Staff Management</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="vehicles-info.html" class="nav-item">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/car-icon (1).svg" height="30px" width="30px" alt="">
+                                </span>
+                                <span class="nav-text">Vehicles</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="hotels.html" class="nav-item">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/building-icon.svg" height="30px" width="30px" alt="">
+                                </span>
+                                <span class="nav-text">Hotels</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="food.html" class="nav-item">
+                                <span class="nav-icon"> <img src="assets/icons/cutlery-icon.svg" height="30px "
+                                        width="30px" alt=""></span>
+                                <span class="nav-text">Restaurants & Menus</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-section system-section">
+
+                    <h3 class="menu-title">System</h3>
+
+                    <a href="#" class="settings">
+                        <span class="nav-icon"><img src="assets/icons/settings-icon.svg" width="30px" height="30px"
+                                alt=""></span>
+                        <span class="nav-text">Settings</span>
+                    </a>
+
+                </div>
+
+            </div>
+            <div class="user-profile">
+
+                <div class="user-logo">QA</div>
+
+                <div class="user-info">
+                    <h4>Qurat ul ain</h4>
+                    <p>Administrator</p>
+                </div>
+
+            </div>
+
+        </aside>
+        <section class="hero-part">
+            <header>
+                <div class="header-left">
+                    <h1>Dashboard
+                        <br> Overview
+                    </h1>
+                    <a href="#">dashboard</a>
+                </div>
+                <div class="header-right">
+                    <!-- search bar -->
+                    <div class="search-bar">
+                        <img src="assets/icons/search-icon.svg" width="20px" height="20px" alt="">
+                        <input type="text" placeholder="Search....">
+                    </div>
+                    <!-- bell iacon -->
+                    <div class="bell-icon">
+                        <img src="assets/icons/bell-icon(1).svg" width="30px " height="30px" alt="">
+                        <sup class="notification">3</sup>
+                    </div>
+
+
+                    <!-- </div> -->
+
+                    <div class="user-profile">
+
+                        <div class="user-logo">QA</div>
+
+                        <div class="header-user-info">
+                            <h4>Qurat ul ain</h4>
+                            <p>Administrator</p>
+                        </div>
+
+                        <i class="fa-solid fa-angle-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <section class="main-section">
+
+                <!-- hero section -->
+                <div class="hero-section ">
+                    <div class="about">
+                        <div class="about-item-1 item ">
+                            <div class="stat-card">
+                                <span class="stat-card-title"> Total staff</span>
+                                <span class="stat-card-title2">12</span>
+                                <span class="stat-card-growth">
+                                    <img src="assets/icons/growth-icon.svg" width="16px" height="16px" alt="">
+                                    <p> +2 this month</p>
+                                </span>
+                            </div>
+                            <div class="stat-card-icon">
+                                <svg class="people" width="40" height="40" viewBox="0 0 144 144"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <g fill="#006AD8">
+                                        <!-- Left person -->
+                                        <circle cx="56.5" cy="48" r="11.8" />
+                                        <path d="M29 79.5C29 69.6 41.3 68 56.5 68S84 69.6 84 79.5V92H29V79.5Z" />
+
+                                        <!-- Right person -->
+                                        <circle cx="88.5" cy="48" r="11.8" />
+                                        <path
+                                            d="M88.5 68C102.8 68 117 70.7 117 80.5V92H91.5V80.5C91.5 76.1 88.8 72.8 84.7 70.5C85.9 68.8 87.1 68 88.5 68Z" />
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+
+                        <div class="about-item-2 item">
+                            <div class="stat-card">
+                                <span class="stat-card-title"> Total Vehicles</span>
+                                <span class="stat-card-title2">8</span>
+                                <span class="stat-card-growth">
+                                    <img src="assets/icons/growth-icon.svg" width="16px" height="16px" alt="">
+                                    <p> +1 this month</p>
+                                </span>
+                            </div>
+                            <div class="stat-card-icon">
+                                <svg class="car-icon" width="40" height="40" viewBox="0 0 128 128"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Car Body -->
+                                    <path d="M27 76V44
+                                           C27 40.8 27.7 37.7 29 34.8
+                                           L36.5 18.5
+                                           C37.7 15.8 40.4 14 43.4 14
+                                           H84.6
+                                           C87.6 14 90.3 15.8 91.5 18.5
+                                           L99 34.8
+                                           C100.3 37.7 101 40.8 101 44
+                                           V76
+                                           C101 80.4 97.4 84 93 84
+                                           H87
+                                           C82.6 84 79 80.4 79 76
+                                           V72
+                                           H49
+                                           V76
+                                           C49 80.4 45.4 84 41 84
+                                           H35
+                                           C30.6 84 27 80.4 27 76Z" fill="rgb(123, 31, 162)" />
+
+                                    <!-- Windshield -->
+                                    <path d="M42.5 22H85.5
+           L92 38H36
+           L42.5 22Z" fill="#6D28D9" />
+
+                                    <!-- Windshield highlight -->
+                                    <path d="M44.5 25H83.5L87.5 35H40.5L44.5 25Z" fill="#A78BFA" opacity="0.55" />
+
+                                    <!-- Left Headlight -->
+                                    <circle cx="41" cy="52" r="6" fill="#EDE9FE" />
+
+                                    <!-- Right Headlight -->
+                                    <circle cx="87" cy="52" r="6" fill="#EDE9FE" />
+
+                                    <!-- Front bumper -->
+                                    <path d="M35 67H45" stroke="#6D28D9" stroke-width="4" stroke-linecap="round" />
+
+                                    <path d="M83 67H93" stroke="#6D28D9" stroke-width="4" stroke-linecap="round" />
+
+                                    <!-- Wheels -->
+                                    <circle cx="39" cy="76" r="6" fill="#4C1D95" />
+                                    <circle cx="89" cy="76" r="6" fill="#4C1D95" />
+
+                                    <!-- Wheel centers -->
+                                    <circle cx="39" cy="76" r="2.5" fill="#DDD6FE" />
+                                    <circle cx="89" cy="76" r="2.5" fill="#DDD6FE" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="about-item-3 item">
+                            <div class="stat-card">
+                                <span class="stat-card-title"> Total Hotels</span>
+                                <span class="stat-card-title2">6</span>
+                                <span class="stat-card-growth">
+                                    <p>no change this month</p>
+                                </span>
+                            </div>
+                            <div class="stat-card-icon">
+                                <div class="stat-card-icon">
+                                    <svg class="building" width="128" height="128" viewBox="0 0 128 128"
+                                        xmlns="http://www.w3.org/2000/svg">
+
+                                        <!-- Buildings -->
+                                        <g>
+
+                                            <!-- Left building -->
+                                            <path d="M33 47H58V103H33V47Z" fill="#A78BFA" />
+
+                                            <!-- Center / Main building -->
+                                            <path d="M40 31H88V103H40V31Z" fill="#8B5CF6" />
+
+                                            <!-- Right building -->
+                                            <path d="M73 63H105V103H73V63Z" fill="#7C3AED" />
+
+                                        </g>
+
+                                        <!-- Windows -->
+                                        <g fill="#FFFFFF">
+
+                                            <rect x="48" y="39" width="8" height="8" />
+                                            <rect x="65" y="39" width="8" height="8" />
+
+                                            <rect x="48" y="55" width="8" height="8" />
+                                            <rect x="65" y="55" width="8" height="8" />
+
+                                            <rect x="40" y="71" width="8" height="8" />
+                                            <rect x="56" y="71" width="8" height="8" />
+                                            <rect x="73" y="71" width="8" height="8" />
+                                            <rect x="89" y="71" width="8" height="8" />
+
+                                            <rect x="40" y="87" width="8" height="8" />
+                                            <rect x="56" y="87" width="8" height="8" />
+                                            <rect x="73" y="87" width="8" height="8" />
+                                            <rect x="89" y="87" width="8" height="8" />
+
+                                        </g>
+
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-item-4 item">
+                            <div class="stat-card">
+                                <span class="stat-card-title"> Total Restaurants</span>
+                                <span class="stat-card-title2">6</span>
+                                <span class="stat-card-growth">
+                                    <img src="assets/icons/growth-icon.svg" width="16px" height="16px" alt="">
+                                    <p> +1 this month</p>
+                                </span>
+                            </div>
+                            <svg class="food" width="24" height="24" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+
+                                <path fill=" rgb(245, 124, 0)"
+                                    d="m8.1 13.34 2.83-2.83L3.91 3.5c-1.56 1.56-1.56 4.09 0 5.66zm6.78-1.81c1.53.71 3.68.21 5.27-1.38 1.91-1.91 2.28-4.65.81-6.12-1.46-1.46-4.2-1.1-6.12.81-1.59 1.59-2.09 3.74-1.38 5.27L3.7 19.87l1.41 1.41L12 14.41l6.88 6.88 1.41-1.41L13.41 13z" />
+                            </svg>
+                        </div>
+                        <div class="about-item-5 item">
+                            <div class="stat-card">
+                                <span class="stat-card-title"> Active Bookings</span>
+                                <span class="stat-card-title2">247</span>
+                                <span class="stat-card-growth">
+                                    <img src="assets/icons/growth-icon.svg" width="16px" height="16px" alt="">
+                                    <p> +18 this month</p>
+                                </span>
+                            </div>
+                            <div class="stat-card-icon">
+                                <svg class="booking" width="24" height="24" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+
+                                    <path fill="#006AD8"
+                                        d="M22 10V6c0-1.11-.9-2-2-2H4c-1.1 0-1.99.89-1.99 2v4c1.1 0 1.99.9 1.99 2s-.89 2-1.99 2v4c0 1.1.89 2 1.99 2h16c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2s.9-2 2-2m-9 7.5h-2v-2h2zm0-4.5h-2v-2h2zm0-4.5h-2v-2h2z" />
+                                </svg>
+                            </div>
+                        </div>
+
+
+                        <div class="about-item-6 item">
+                            <div class="stat-card">
+                                <span class="stat-card-title"> Monthly Revenue</span>
+                                <span class="stat-card-title2">$95,000</span>
+                                <span class="stat-card-growth">
+                                    <img src="assets/icons/growth-icon.svg" width="16px" height="16px" alt="">
+                                    <p> +14.5% vs last month</p>
+                                </span>
+                            </div>
+                            <div class="stat-card-icon">
+                                <svg class="dollar" width="24" height="24" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path fill=" rgb(23, 114, 105)"
+                                        d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4" />
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- charts  -->
+                <div class="charts">
+                    <div class="revenue">
+                        <div class="revenue-content">
+                            <div class="revenue-left">
+                                <p>Revenue Overview</p>
+                                <p class="for-year">Monthly revenue for 2025</p>
+                            </div>
+                            <div class="revenue-right">
+                                <span>2025</span>
+                            </div>
+                        </div>
+                        <img src="assets/icons/curve_data.svg" alt="">
+                    </div>
+                    <div class="recent-activity ">
+                        <div class="revenue-content">
+                            <div class="revenue-left">
+                                <p> Bookings</p>
+                                <p class="for-year">Monthly bookings count</p>
+                            </div>
+                        </div>
+                        <svg width="100%" height="200px" class="bar-chart" viewBox="0 0 1000 300"
+                            preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+
+                            <!-- Grid lines -->
+                            <g stroke="#f0f0f0" stroke-dasharray="3 3">
+                                <line x1="70" y1="20" x2="980" y2="20" />
+                                <line x1="70" y1="80" x2="980" y2="80" />
+                                <line x1="70" y1="140" x2="980" y2="140" />
+                                <line x1="70" y1="200" x2="980" y2="200" />
+                                <line x1="70" y1="260" x2="980" y2="260" />
+                            </g>
+
+                            <!-- Y-axis labels -->
+                            <g fill="#999" font-size="12" text-anchor="end" font-family="Arial, sans-serif">
+
+                                <text x="60" y="24">200</text>
+                                <text x="60" y="84">150</text>
+                                <text x="60" y="144">100</text>
+                                <text x="60" y="204">50</text>
+                                <text x="60" y="264">0</text>
+
+                            </g>
+
+                            <!-- Bars -->
+                            <g fill="#006ad8">
+
+                                <rect x="95" y="145" width="45" height="115" rx="5" />
+                                <rect x="170" y="165" width="45" height="95" rx="5" />
+                                <rect x="245" y="115" width="45" height="145" rx="5" />
+                                <rect x="320" y="90" width="45" height="170" rx="5" />
+                                <rect x="395" y="130" width="45" height="130" rx="5" />
+                                <rect x="470" y="70" width="45" height="190" rx="5" />
+                                <rect x="545" y="45" width="45" height="215" rx="5" />
+                                <rect x="620" y="25" width="45" height="235" rx="5" />
+                                <rect x="695" y="85" width="45" height="175" rx="5" />
+                                <rect x="770" y="60" width="45" height="200" rx="5" />
+                                <rect x="845" y="75" width="45" height="185" rx="5" />
+                                <rect x="920" y="35" width="45" height="225" rx="5" />
+
+                            </g>
+
+                            <!-- X-axis labels -->
+                            <g fill="#999" font-size="12" text-anchor="middle" font-family="Arial, sans-serif">
+
+                                <text x="117" y="285">Jan</text>
+                                <text x="192" y="285">Feb</text>
+                                <text x="267" y="285">Mar</text>
+                                <text x="342" y="285">Apr</text>
+                                <text x="417" y="285">May</text>
+                                <text x="492" y="285">Jun</text>
+                                <text x="567" y="285">Jul</text>
+                                <text x="642" y="285">Aug</text>
+                                <text x="717" y="285">Sep</text>
+                                <text x="792" y="285">Oct</text>
+                                <text x="867" y="285">Nov</text>
+                                <text x="942" y="285">Dec</text>
+
+                            </g>
+
+                        </svg>
+
+                    </div>
+                </div>
+                <!-- activity -->
+                <div class="activity-section">
+                    <div class="activity">
+                        <div class="activity-content">
+                            <div class="recent-activity-head">
+                                <p>Recent-Activity</p>
+                                <span>View all</span>
+                            </div>
+                            <div class="activity-list">
+                                <!-- Activity 1 -->
+                                <div class="activity-item">
+                                    <div class="activity-avatar avatar-blue body">Mk</div>
+                                    <div class="activity-info">
+                                        <div class="activity-title body-small">
+                                            New booking confirmed — Tour Package #1089
+                                        </div>
+                                        <div class="activity-meta caption">
+                                            <span>Malik Khan</span>
+                                            <span class="meta-dot">·</span>
+                                            <span>2 minutes ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="activity-status">Active</span>
+                                </div>
+                                <!-- Activity 2 -->
+                                <div class="activity-item">
+                                    <div class="activity-avatar avatar-purple">Ak</div>
+                                    <div class="activity-info">
+                                        <div class="activity-title body-small">
+                                            New staff member added — Abdul kareem
+                                        </div>
+                                        <div class="activity-meta caption">
+                                            <span>Abdul kareem</span>
+                                            <span class="meta-dot">·</span>
+                                            <span>15 minutes ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="activity-status">Active</span>
+                                </div>
+                                <!-- Activity 3 -->
+                                <div class="activity-item">
+                                    <div class="activity-avatar avatar-orange">MS</div>
+                                    <div class="activity-info ">
+                                        <div class="activity-title body-small">
+                                            Vehicle returned — Toyota Hiace (DEF-5678)
+                                        </div>
+                                        <div class="activity-meta caption">
+                                            <span>Muhammad Saleem</span>
+                                            <span class="meta-dot caption">·</span>
+                                            <span>1 hour ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="activity-status">Active</span>
+                                </div>
+
+                                <div class="activity-item">
+                                    <div class="activity-avatar avatar-blue">RK</div>
+                                    <div class="activity-info ">
+                                        <div class="activity-title body-small">
+                                            Hotel reservation cancelled — Booking #0987
+                                        </div>
+                                        <div class="activity-meta caption">
+                                            <span>Robert Kim</span>
+                                            <span class="meta-dot caption">·</span>
+                                            <span>2 hours ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="activity-status inactive ">Inactive</span>
+                                </div>
+
+                                <div class="activity-item">
+                                    <div class="activity-avatar avatar-red">LT</div>
+                                    <div class="activity-info ">
+                                        <div class="activity-title body-small">
+                                            Menu item updated at Spice Garden
+                                        </div>
+                                        <div class="activity-meta caption">
+                                            <span>Lisa Thompson</span>
+                                            <span class="meta-dot caption">·</span>
+                                            <span>3 hours ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="activity-status">Active</span>
+                                </div>
+
+                                <div class="activity-item">
+                                    <div class="activity-avatar avatar-green">AW</div>
+                                    <div class="activity-info ">
+                                        <div class="activity-title body-small">
+                                            Payment received — Booking #1234 ($2,400)
+                                        </div>
+                                        <div class="activity-meta caption">
+                                            <span>Amanda Wilson</span>
+                                            <span class="meta-dot caption">·</span>
+                                            <span>4 hours ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="activity-status">Active</span>
+                                </div>
+
+                                <div class="activity-item">
+                                    <div class="activity-avatar avatar-teal">SJ</div>
+                                    <div class="activity-info ">
+                                        <div class="activity-title body-small">
+                                            New hotel package added — Riverside Plaza
+                                        </div>
+                                        <div class="activity-meta caption">
+                                            <span>Sarah Johnson</span>
+                                            <span class="meta-dot caption">·</span>
+                                            <span>5 hours ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="activity-status">Active</span>
+                                </div>
+
+                                <div class="activity-item">
+                                    <div class="activity-avatar avatar-orange">DL</div>
+                                    <div class="activity-info ">
+                                        <div class="activity-title body-small">
+                                            Vehicle maintenance scheduled — Bus PQR-1234
+                                        </div>
+                                        <div class="activity-meta caption">
+                                            <span>Daniel Lee</span>
+                                            <span class="meta-dot caption">·</span>
+                                            <span>6 hours ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="activity-status pending">Pending</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quick-action">
+                        <div class="quick-action-content">
+                            <p>Quick Actions</p>
+                            <div class="multi-box">
+                                <div class="btn-primary btn-outline btn heading-3" style="border: 1px solid #006AD8 ">
+                                    <svg width="30" height="30" viewBox="0 0 144 144"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <g fill="#006AD8">
+                                            <!-- Left person -->
+                                            <circle cx="56.5" cy="48" r="11.8" />
+                                            <path d="M29 79.5C29 69.6 41.3 68 56.5 68S84 69.6 84 79.5V92H29V79.5Z" />
+
+                                            <!-- Right person -->
+                                            <circle cx="88.5" cy="48" r="11.8" />
+                                            <path
+                                                d="M88.5 68C102.8 68 117 70.7 117 80.5V92H91.5V80.5C91.5 76.1 88.8 72.8 84.7 70.5C85.9 68.8 87.1 68 88.5 68Z" />
+                                        </g>
+                                    </svg>
+                                    <p class="body-small one"> Add Staff</p>
+                                </div>
+
+                                <div class="btn-outline btn-secondary btn heading-3" style="border: 1px solid purple">
+                                    <svg width="30" height="30" viewBox="0 0 128 128"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <!-- Car Body -->
+                                        <path d="M27 76V44
+                                           C27 40.8 27.7 37.7 29 34.8
+                                           L36.5 18.5
+                                           C37.7 15.8 40.4 14 43.4 14
+                                           H84.6
+                                           C87.6 14 90.3 15.8 91.5 18.5
+                                           L99 34.8
+                                           C100.3 37.7 101 40.8 101 44
+                                           V76
+                                           C101 80.4 97.4 84 93 84
+                                           H87
+                                           C82.6 84 79 80.4 79 76
+                                           V72
+                                           H49
+                                           V76
+                                           C49 80.4 45.4 84 41 84
+                                           H35
+                                           C30.6 84 27 80.4 27 76Z" fill="rgb(123, 31, 162)" />
+
+                                        <!-- Windshield -->
+                                        <path d="M42.5 22H85.5
+           L92 38H36
+           L42.5 22Z" fill="#6D28D9" />
+
+                                        <!-- Windshield highlight -->
+                                        <path d="M44.5 25H83.5L87.5 35H40.5L44.5 25Z" fill="#A78BFA" opacity="0.55" />
+
+                                        <!-- Left Headlight -->
+                                        <circle cx="41" cy="52" r="6" fill="#EDE9FE" />
+
+                                        <!-- Right Headlight -->
+                                        <circle cx="87" cy="52" r="6" fill="#EDE9FE" />
+
+                                        <!-- Front bumper -->
+                                        <path d="M35 67H45" stroke="#6D28D9" stroke-width="4" stroke-linecap="round" />
+
+                                        <path d="M83 67H93" stroke="#6D28D9" stroke-width="4" stroke-linecap="round" />
+
+                                        <!-- Wheels -->
+                                        <circle cx="39" cy="76" r="6" fill="#4C1D95" />
+                                        <circle cx="89" cy="76" r="6" fill="#4C1D95" />
+
+                                        <!-- Wheel centers -->
+                                        <circle cx="39" cy="76" r="2.5" fill="#DDD6FE" />
+                                        <circle cx="89" cy="76" r="2.5" fill="#DDD6FE" />
+                                    </svg>
+                                    <p class="body-small two"> Add Vehicles</p>
+                                </div>
+                                <div class="btn-outline btn-primary btn heading-3">
+                                    <svg width="30" height="30" viewBox="0 0 128 128"
+                                        xmlns="http://www.w3.org/2000/svg">
+
+                                        <g>
+
+                                            <!-- Left building -->
+                                            <path d="M33 47H58V103H33V47Z" fill="#A78BFA" />
+
+                                            <!-- Center / Main building -->
+                                            <path d="M40 31H88V103H40V31Z" fill="#8B5CF6" />
+
+                                            <!-- Right building -->
+                                            <path d="M73 63H105V103H73V63Z" fill="#7C3AED" />
+
+                                        </g>
+
+                                        <!-- Windows -->
+                                        <g fill="#FFFFFF">
+
+                                            <rect x="48" y="39" width="8" height="8" />
+                                            <rect x="65" y="39" width="8" height="8" />
+
+                                            <rect x="48" y="55" width="8" height="8" />
+                                            <rect x="65" y="55" width="8" height="8" />
+
+                                            <rect x="40" y="71" width="8" height="8" />
+                                            <rect x="56" y="71" width="8" height="8" />
+                                            <rect x="73" y="71" width="8" height="8" />
+                                            <rect x="89" y="71" width="8" height="8" />
+
+                                            <rect x="40" y="87" width="8" height="8" />
+                                            <rect x="56" y="87" width="8" height="8" />
+                                            <rect x="73" y="87" width="8" height="8" />
+                                            <rect x="89" y="87" width="8" height="8" />
+
+                                        </g>
+
+                                    </svg>
+                                    <p class="body-small three"> Add hotels</p>
+                                </div>
+                                <div class="btn-outline btn-secondary btn heading-3" style="border: 1px solid orange">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+
+                                        <path fill=" rgb(245, 124, 0)"
+                                            d="m8.1 13.34 2.83-2.83L3.91 3.5c-1.56 1.56-1.56 4.09 0 5.66zm6.78-1.81c1.53.71 3.68.21 5.27-1.38 1.91-1.91 2.28-4.65.81-6.12-1.46-1.46-4.2-1.1-6.12.81-1.59 1.59-2.09 3.74-1.38 5.27L3.7 19.87l1.41 1.41L12 14.41l6.88 6.88 1.41-1.41L13.41 13z" />
+                                    </svg>
+                                    <p class="body-small four"> Add Restaurants</p>
+                                </div>
+                                <div class="btn-outline btn-secondary btn heading-3" style="border: 1px solid red;">
+                                    <i class="fa-regular fa-newspaper"></i>
+                                    <p class="body-small five">Generate report </p>
+                                </div>
+                                <div class="btn-outline btn-primary btn heading-3" style="border: 1px solid blue;">
+                                    <i class="fa-solid fa-calendar-check"></i>
+                                    <p class="body-small six">New booking</p>
+                                </div>
+                            </div>
+
+                            <div class="estimated-revenue">
+                                <p class="body-small" style="color: gray;"> Total Revenue This Year</p>
+                                <p class="heading-1" style="color: rgb(59, 59, 59); font-size: 35px;">$816,000</p>
+                                <p class="caption"
+                                    style="display: flex; flex-direction: row; gap: 4px; color: rgb(60, 150, 60);"><img
+                                        src="assets/icons/growth-icon.svg" width="25px" height="25px" alt=""> +22.3% vs
+                                    Last year</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

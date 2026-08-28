@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TourAdmin</title>
+    <link rel="icon" type="icon" href="assets/images/tourism-logo.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="general.css">
+    <link rel="stylesheet" href="staff-management.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/brands.min.css"
+        integrity="sha512-m0oLz1v7KqlXtoyxY2LmR11D1iUnjOykxdeLg2FjtwKwPW78NYG5/XETzS+KDekWZqZIRsQNhPwpQuxtOQ4+nw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main>
+        <aside class="sidebar">
+
+            <!-- Logo -->
+            <div class="logo-section">
+                <span class="logo-icon"><img src="assets/icons/tour-icon.svg" width="35px" height="35px"
+                        alt="tour admin logo"></span>
+
+                <div class="logo-text">
+                    <h2>TourAdmin</h2>
+                    <p>Management System</p>
+                </div>
+            </div>
+            <hr>
+
+
+            <div class="sidebar-menu">
+                <div class="menu-section">
+                    <h3 class="menu-title">Main menu</h3>
+                    <ul>
+
+                        <li>
+                            <a href="index.html" class="nav-item ">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/dashboard-icon.svg" width="30px" height="30px">
+                                </span>
+                                <span class="nav-text">Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="staff-info.html" class="nav-item active">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/people-icon.svg" width="30px" height="30px"
+                                        alt="people-icon">
+                                </span>
+                                <span class="nav-text "
+                                    style="color: white;  font-weight: 500; font-size: 1.01rem;">Staff Management</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="vehicles-info.html" class="nav-item">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/car-icon (1).svg" height="30px" width="30px" alt="">
+                                </span>
+                                <span class="nav-text">Vehicles</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="hotels.html" class="nav-item">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/building-icon.svg" height="30px" width="30px" alt="">
+                                </span>
+                                <span class="nav-text">Hotels</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="food.html" class="nav-item">
+                                <span class="nav-icon"> <img src="assets/icons/cutlery-icon.svg" height="30px "
+                                        width="30px" alt=""></span>
+                                <span class="nav-text">Restaurants & Menus</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-section system-section">
+
+                    <h3 class="menu-title">System</h3>
+
+                    <a href="#" class="settings">
+                        <span class="nav-icon"><img src="assets/icons/settings-icon.svg" width="30px" height="30px"
+                                alt=""></span>
+                        <span class="nav-text">Settings</span>
+                    </a>
+
+                </div>
+
+            </div>
+            <div class="user-profile">
+
+                <div class="user-logo">QA</div>
+
+                <div class="logo-text">
+                    <h2>Qurat ul ain</h2>
+                    <p>Administrator</p>
+                </div>
+
+            </div>
+
+        </aside>
+        <div class="hero-part">
+            <header>
+                <div class="header-left">
+                    <h1>Staff Management</h1>
+                    <a href="#">dashboard</a>
+                </div>
+                <div class="header-right">
+                    <!-- search bar -->
+                    <div class="search-bar">
+                        <img src="assets/icons/search-icon.svg" width="20px" height="20px" alt="">
+                        <input type="text" placeholder="Search....">
+                    </div>
+                    <!-- bell iacon -->
+                    <div class="bell-icon">
+                        <img src="assets/icons/bell-icon(1).svg" width="30px " height="30px" alt="">
+                        <sup class="notification">3</sup>
+                    </div>
+
+
+                    <!-- </div> -->
+
+                    <div class="user-profile">
+
+                        <div class="user-logo">QA</div>
+
+                        <div class="header-user-info">
+                            <h4>Qurat ul ain</h4>
+                            <p>Administrator</p>
+                        </div>
+                        <i class="fa-solid fa-angle-down"></i>
+
+                    </div>
+                </div>
+            </header>
+            <!-- main body of satff -->
+            <div class="section-head ">
+                <div class="staff-details">
+                    <h1 class="heading-2" style="color: rgb(62, 52, 50);">Staff Management</h1>
+                    <p class="" caption> 12 Total staff</p>
+
+                </div>
+                <div class="add-staff">
+                    <button>+Add staff</button>
+                </div>
+            </div>
+            <div class="search-section">
+                <div class="find-out">
+                    <img src="assets/icons/search-icon.svg" width="20px" height="20px" alt="">
+                    <input type="text" placeholder="Search by names  or email ...">
+                </div>
+
+                <div class="select-option">
+                    <label for="role">Roles</label>
+                    <select id="role">
+                        <option>All Roles</option>
+                        <option>Admin</option>
+                        <option>Tour guide</option>
+                        <option>driver</option>
+                        <option>Booking agent</option>
+                        <option> Hotel Manager</option>
+                        <option>Marketing office</option>
+                    </select>
+                </div>
+
+                <div class="select-option">
+                    <label for="status"> Status</label>
+                    <select name="status" id="status">
+                        <option value="all status"> All status</option>
+                        <option value="active">Active</option>
+                        <option value="inactive"> inactive</option>
+                    </select>
+                </div>
+
+                <div class="results">
+                    <span class="body">12 results</span>
+                </div>
+            </div>
+            <table class="table">
+                <thead>
+                    <th style="max-width: 135px;">Staff member</th>
+                    <th> Email</th>
+                    <th>Phone</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th>Join date </th>
+                    <th>Actions</th>
+
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td>
+                            <div class="staff">
+                                <div class="avatar blue">JW</div>
+                                <strong class="text">James Wilson</strong>
+                            </div>
+                        </td>
+                        <td class="text">james@touradmin.com</td>
+                        <td class="text">+1 234 567 8901</td>
+                        <td>
+                            <span class="role admin " >Admin</span>
+                        </td>
+                        <td>
+                            <span class="status active  ">Active</span>
+                        </td>
+                        <td class="text">2022-01-15</td>
+                        <td>
+                            <div class="actions">
+                                <span> <i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="table-row">
+                        <td>
+                            <div class="staff">
+                                <div class="avatar purple">SJ</div>
+                                <strong class="text">Sarah Johnson</strong>
+                            </div>
+                        </td>
+                        <td class="text">sarah@touradmin.com</td>
+                        <td class="text">+1 234 567 8902</td>
+                        <td>
+                            <span class="role tour-guide">Tour Guide</span>
+                        </td>
+                        <td>
+                            <span class="status active">Active</span>
+                        </td>
+
+                        <td class="text">2022-03-20</td>
+
+                        <td>
+                            <div class="actions">
+                                <span> <i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="table-row">
+                        <td>
+                            <div class="staff">
+                                <div class="avatar orange">MC</div>
+                                <strong class="text">Michael Chen</strong>
+                            </div>
+                        </td>
+
+                        <td class="text">michael@touradmin.com</td>
+                        <td class="text">+1 234 567 8903</td>
+
+                        <td>
+                            <span class="role driver">Driver</span>
+                        </td>
+
+                        <td>
+                            <span class="status active">Active</span>
+                        </td>
+
+                        <td class="text">2022-05-10</td>
+
+                        <td>
+                            <div class="actions">
+                                <span> <i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="table-row">
+                        <td>
+                            <div class="staff">
+                                <div class="avatar teal">ED</div>
+                                <strong class="text">Emily Davis</strong>
+                            </div>
+                        </td>
+
+                        <td class="text">emily@touradmin.com</td>
+                        <td class="text">+1 234 567 8904</td>
+
+                        <td>
+                            <span class="role booking-agent">Booking Agent</span>
+                        </td>
+
+                        <td>
+                            <span class="status active">Active</span>
+                        </td>
+
+                        <td class="text">2022-07-01</td>
+
+                        <td>
+                            <div class="actions">
+                                <span> <i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="table-row">
+                        <td>
+                            <div class="staff">
+                                <div class="avatar dark-blue">RK</div>
+                                <strong class="text">Robert Kim</strong>
+                            </div>
+                        </td>
+
+                        <td class="text">robert@touradmin.com</td>
+                        <td class="text">+1 234 567 8905</td>
+
+                        <td>
+                            <span class="role hotel-manager">Hotel Manager</span>
+                        </td>
+
+                        <td>
+                            <span class="status inactive">Inactive</span>
+                        </td>
+
+                        <td class="text">2022-08-15</td>
+
+                        <td>
+                            <div class="actions">
+                                <span> <i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="table-row">
+                        <td>
+                            <div class="staff">
+                                <div class="avatar red">LT</div>
+                                <strong class="text">Lisa Thompson</strong>
+                            </div>
+                        </td>
+
+                        <td class="text">lisa@touradmin.com</td>
+                        <td class="text">+1 234 567 8906</td>
+
+                        <td>
+                            <span class="role restaurant-manager">Restaurant Manager</span>
+                        </td>
+
+                        <td>
+                            <span class="status active">Active</span>
+                        </td>
+
+                        <td class="text">2022-09-20</td>
+
+                        <td>
+                            <div class="actions">
+                                <span> <i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="table-row">
+                        <td>
+                            <div class="staff">
+                                <div class="avatar blue">DL</div>
+                                <strong class="text">Daniel Lee</strong>
+                            </div>
+                        </td>
+                        <td class="text">daniel@touradmin.com</td>
+                        <td class="text">+1 234 567 8909</td>
+                        <td>
+                            <span class="role driver">Driver</span>
+                        </td>
+                        <td>
+                            <span class="status inactive">Inactive</span>
+                        </td>
+                        <td class="text">2023-02-28</td>
+                        <td>
+                            <div class="actions">
+                                <span><i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="table-row">
+                        <td>
+                            <div class="staff">
+                                <div class="avatar purple">AW</div>
+                                <strong class="text">Amanda Wilson</strong>
+                            </div>
+                        </td>
+                        <td class="text">amanda@touradmin.com</td>
+                        <td class="text">+1 234 567 8910</td>
+                        <td>
+                            <span class="role booking-agent">Booking Agent</span>
+                        </td>
+                        <td>
+                            <span class="status active">Active</span>
+                        </td>
+                        <td class="text">2023-04-15</td>
+                        <td>
+                            <div class="actions">
+                                <span><i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="table-row">
+                        <td>
+                            <div class="staff">
+                                <div class="avatar orange">CR</div>
+                                <strong class="text">Carlos Rivera</strong>
+                            </div>
+                        </td>
+                        <td class="text">carlos@touradmin.com</td>
+                        <td class="text">+1 234 567 8911</td>
+                        <td>
+                            <span class="role tour-guide">Tour Guide</span>
+                        </td>
+                        <td>
+                            <span class="status active">Active</span>
+                        </td>
+                        <td class="text">2023-06-01</td>
+                        <td>
+                            <div class="actions">
+                                <span><i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+
+            </table>
+        </div>
+    </main>
+
+</body>
+
+</html>

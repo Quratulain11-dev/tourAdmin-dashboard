@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TourAdmin</title>
+    <link rel="icon" type="icon" href="assets/images/tourism-logo.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="general.css">
+    <!-- <link rel="stylesheet" href="hotel.css"> -->
+    <link rel="stylesheet" href="food.css">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/brands.min.css"
+        integrity="sha512-m0oLz1v7KqlXtoyxY2LmR11D1iUnjOykxdeLg2FjtwKwPW78NYG5/XETzS+KDekWZqZIRsQNhPwpQuxtOQ4+nw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body>
+    <main>
+        <aside class="sidebar">
+
+            <!-- Logo -->
+            <div class="logo-section">
+                <span class="logo-icon"><img src="assets/icons/tour-icon.svg" width="35px" height="35px"
+                        alt="tour admin logo"></span>
+
+                <div class="logo-text">
+                    <h2>TourAdmin</h2>
+                    <p>Management System</p>
+                </div>
+            </div>
+            <hr>
+
+
+            <div class="sidebar-menu">
+                <div class="menu-section">
+                    <h3 class="menu-title">Main menu</h3>
+                    <ul>
+
+                        <li>
+                            <a href="index.html" class="nav-item">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/dashboard-icon.svg" width="30px" height="30px">
+                                </span>
+                                <span class="nav-text">Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="staff-info.html" class="nav-item">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/people-icon.svg" width="30px" height="30px"
+                                        alt="people-icon">
+                                </span>
+                                <span class="nav-text">Staff Management</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="vehicles-info.html" class="nav-item">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/car-icon (1).svg" height="30px" width="30px" alt="">
+                                </span>
+                                <span class="nav-text">Vehicles</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="hotels.html" class="nav-item ">
+                                <span class="nav-icon">
+                                    <img src="assets/icons/building-icon.svg" height="30px" width="30px" alt="">
+                                </span>
+                                <span class="nav-text">Hotels</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="food.html" class="nav-item active">
+                                <span class="nav-icon"> <img src="assets/icons/cutlery-icon.svg" height="30px "
+                                        width="30px" alt=""></span>
+                                <span class="nav-text"
+                                    style="color: white;  font-weight: 500; font-size: 1.01rem;">Restaurants &
+                                    Menus</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-section system-section">
+
+                    <h3 class="menu-title">System</h3>
+
+                    <a href="#" class="settings">
+                        <span class="nav-icon"><img src="assets/icons/settings-icon.svg" width="30px" height="30px"
+                                alt=""></span>
+                        <span class="nav-text">Settings</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="user-profile">
+
+                <div class="user-logo">QA</div>
+
+                <div class="user-info">
+                    <h4>Qurat ul ain</h4>
+                    <p>Administrator</p>
+                </div>
+
+            </div>
+
+        </aside>
+        <div class="hero-part">
+            <header>
+                <div class="header-left">
+                    <h1>Dashboard
+                        <br> Overview
+                    </h1>
+                    <a href="#">dashboard</a>
+                </div>
+                <div class="header-right">
+                    <!-- search bar -->
+                    <div class="search-bar">
+                        <img src="assets/icons/search-icon.svg" width="20px" height="20px" alt="">
+                        <input type="text" placeholder="Search....">
+                    </div>
+                    <!-- bell iacon -->
+                    <div class="bell-icon">
+                        <img src="assets/icons/bell-icon(1).svg" width="30px " height="30px" alt="">
+                        <sup class="notification">3</sup>
+                    </div>
+
+
+                    <!-- </div> -->
+
+                    <div class="user-profile">
+
+                        <div class="user-logo">QA</div>
+
+                        <div class="header-user-info">
+                            <h4>Qurat ul ain</h4>
+                            <p>Administrator</p>
+                        </div>
+                        <i class="fa-solid fa-angle-down"></i>
+
+                    </div>
+                </div>
+            </header>
+
+
+            <!-- main body -->
+            <div class="section-head ">
+                <div class="head-details">
+                    <h1 class="heading-2" style="color: rgb(62, 52, 50);">Restaurants & Menus </h1>
+                    <p class="" caption> 6 total restaurant</p>
+
+                </div>
+                <div class="add-staff">
+                    <button>+Add Restaurants</button>
+                </div>
+            </div>
+
+            <div class="search-section">
+                <div class="find-out">
+                    <img src="assets/icons/search-icon.svg" width="20px" height="20px" alt="">
+                    <input type="text" placeholder="Search by names  or location">
+                </div>
+
+                <div class="select-option">
+                    <label for="role">Cuisine</label>
+                    <select id="role">
+                        <option>All Cuisines </option>
+                        <option>Thai</option>
+                        <option>Chinese</option>
+                        <option>Italian</option>
+                        <option>Indian</option>
+                        <option>Seafood</option>
+                        <option>International</option>
+                        <option>Japanese</option>
+                        <option>French</option>
+                        <option>Mexican</option>
+                        <option>Mediterranean</option>
+
+                    </select>
+                </div>
+
+                <div class="select-option">
+                    <label for="status"> Status</label>
+                    <select name="status" id="status">
+                        <option value="all status"> All status</option>
+                        <option value="active">Available</option>
+                        <option value="inactive"> not Available</option>
+                        <option value="pending"> pending</option>
+                    </select>
+                </div>
+
+                <div class="results">
+                    <span class="body">6 results</span>
+                </div>
+            </div>
+
+            <table class="table">
+                <thead>
+                    <th>Restaurant</th>
+                    <th> location </th>
+                    <th>contact</th>
+                    <th>Cuisine</th>
+                    <th>opening hours</th>
+                    <th>status </th>
+                    <th>action</th>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td>
+                            <div class="food">
+                                <div class="avatar">
+                                    <i class="fa-solid fa-utensils"></i>
+                                </div>
+                                <div style="display: flex; flex-direction: column; ">
+                                      <strong class="text">Spice Garden</strong>
+                                <span class="text-sm">
+                                    5 menu items
+                                </span>
+                                </div>
+                              
+                            </div>
+                        </td>
+
+                        <td>
+                            <span class="text">
+                                <i class="fa-solid fa-location-dot"></i> Bangkok
+                            </span>
+                        </td>
+
+                        <td class="text">+66 2 123 4567</td>
+
+                        <td>
+                            <span class="text"
+                                style="color: #e44d26; padding: 4px 8px; border-radius: 6px; background-color: #fcebea;">
+                                Thai
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="text">
+                                <i class="fa-regular fa-clock"></i> 11:00 AM – 11:00 PM
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="text"
+                                style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+                                Active
+                            </span>
+                        </td>
+
+                        <td>
+                            <div class="actions text">
+                                <span><i class="fa-solid fa-eye"></i></span>
+                                <span><i class="fa-solid fa-pencil"></i></span>
+                                <span><i class="fa-solid fa-trash"></i></span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Row 1: Dragon Palace -->
+<tr class="table-row">
+    <td>
+        <div class="food">
+            <div class="avatar">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div style="display: flex; flex-direction: column;">
+                <strong class="text">Dragon Palace</strong>
+                <span class="text-sm">3 menu items</span>
+            </div>
+        </div>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-solid fa-location-dot"></i> Bangkok
+        </span>
+    </td>
+
+    <td class="text">+66 2 234 5678</td>
+
+    <td>
+        <span class="text"
+            style="color: #e44d26; padding: 4px 8px; border-radius: 6px; background-color: #fcebea;">
+            Chinese
+        </span>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-regular fa-clock"></i> 10:00 AM – 10:00 PM
+        </span>
+    </td>
+
+    <td>
+        <span class="text"
+            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+            Active
+        </span>
+    </td>
+
+    <td>
+        <div class="actions text">
+            <span><i class="fa-solid fa-eye"></i></span>
+            <span><i class="fa-solid fa-pencil"></i></span>
+            <span><i class="fa-solid fa-trash"></i></span>
+        </div>
+    </td>
+</tr>
+
+
+<!-- Row 2: La Bella Vita -->
+<tr class="table-row">
+    <td>
+        <div class="food">
+            <div class="avatar">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div style="display: flex; flex-direction: column;">
+                <strong class="text">La Bella Vita</strong>
+                <span class="text-sm">4 menu items</span>
+            </div>
+        </div>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-solid fa-location-dot"></i> Phuket
+        </span>
+    </td>
+
+    <td class="text">+66 7 345 6789</td>
+
+    <td>
+        <span class="text"
+            style="color: #37834a; padding: 4px 8px; border-radius: 6px; background-color: #e9f5eb;">
+            Italian
+        </span>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-regular fa-clock"></i> 6:00 PM – 11:00 PM
+        </span>
+    </td>
+
+    <td>
+        <span class="text"
+            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+            Active
+        </span>
+    </td>
+
+    <td>
+        <div class="actions text">
+            <span><i class="fa-solid fa-eye"></i></span>
+            <span><i class="fa-solid fa-pencil"></i></span>
+            <span><i class="fa-solid fa-trash"></i></span>
+        </div>
+    </td>
+</tr>
+
+
+<!-- Row 3: The Seafood Harbor -->
+<tr class="table-row">
+    <td>
+        <div class="food">
+            <div class="avatar">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div style="display: flex; flex-direction: column;">
+                <strong class="text">The Seafood Harbor</strong>
+                <span class="text-sm">3 menu items</span>
+            </div>
+        </div>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-solid fa-location-dot"></i> Phuket
+        </span>
+    </td>
+
+    <td class="text">+66 7 456 7890</td>
+
+    <td>
+        <span class="text"
+            style="color: #0077b6; padding: 4px 8px; border-radius: 6px; background-color: #e8f4fb;">
+            Seafood
+        </span>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-regular fa-clock"></i> 11:00 AM – 10:00 PM
+        </span>
+    </td>
+
+    <td>
+        <span class="text"
+            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+            Active
+        </span>
+    </td>
+
+    <td>
+        <div class="actions text">
+            <span><i class="fa-solid fa-eye"></i></span>
+            <span><i class="fa-solid fa-pencil"></i></span>
+            <span><i class="fa-solid fa-trash"></i></span>
+        </div>
+    </td>
+</tr>
+
+
+<!-- Row 4: Spice Route -->
+<tr class="table-row">
+    <td>
+        <div class="food">
+            <div class="avatar">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div style="display: flex; flex-direction: column;">
+                <strong class="text">Spice Route</strong>
+                <span class="text-sm">2 menu items</span>
+            </div>
+        </div>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-solid fa-location-dot"></i> Chiang Mai
+        </span>
+    </td>
+
+    <td class="text">+66 5 567 8901</td>
+
+    <td>
+        <span class="text"
+            style="color: #f57c00; padding: 4px 8px; border-radius: 6px; background-color: #fff1e6;">
+            Indian
+        </span>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-regular fa-clock"></i> 12:00 PM – 10:00 PM
+        </span>
+    </td>
+
+    <td>
+        <span class="text"
+            style="color: #666; padding: 4px; border-radius: 16px; background-color: #eeeeee;">
+            Inactive
+        </span>
+    </td>
+
+    <td>
+        <div class="actions text">
+            <span><i class="fa-solid fa-eye"></i></span>
+            <span><i class="fa-solid fa-pencil"></i></span>
+            <span><i class="fa-solid fa-trash"></i></span>
+        </div>
+    </td>
+</tr>
+
+
+<!-- Row 5: World Fusion Kitchen -->
+<tr class="table-row">
+    <td>
+        <div class="food">
+            <div class="avatar">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div style="display: flex; flex-direction: column;">
+                <strong class="text">World Fusion Kitchen</strong>
+                <span class="text-sm">3 menu items</span>
+            </div>
+        </div>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-solid fa-location-dot"></i> Bangkok
+        </span>
+    </td>
+
+    <td class="text">+66 2 678 9012</td>
+
+    <td>
+        <span class="text"
+            style="color: #7b1fa2; padding: 4px 8px; border-radius: 6px; background-color: #f3eafa;">
+            International
+        </span>
+    </td>
+
+    <td>
+        <span class="text">
+            <i class="fa-regular fa-clock"></i> 7:00 AM – 11:00 PM
+        </span>
+    </td>
+
+    <td>
+        <span class="text"
+            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+            Active
+        </span>
+    </td>
+
+    <td>
+        <div class="actions text">
+            <span><i class="fa-solid fa-eye"></i></span>
+            <span><i class="fa-solid fa-pencil"></i></span>
+            <span><i class="fa-solid fa-trash"></i></span>
+        </div>
+    </td>
+</tr>
+
+
+
+                
+                </tbody>
+            </table>
+
+    </main>
+
+</body>
+
+</html>
