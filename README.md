@@ -3,6 +3,8 @@
 A clean and responsive **Tour Admin Dashboard UI** built using only **HTML and CSS**.
 
 The main purpose of this project was to practice creating a structured admin dashboard layout, working with responsive designs, tables, navigation, cards, and different UI components.
+## live preview
+ *https://quratulain11-dev.github.io/tourAdmin-dashboard/
 
 ## ✨ Features
 
