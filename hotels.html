@@ -163,368 +163,375 @@
                     <button>+Add hotel</button>
                 </div>
             </div>
-
             <div class="search-section">
                 <div class="find-out">
                     <img src="assets/icons/search-icon.svg" width="20px" height="20px" alt="">
                     <input type="text" placeholder="Search by names  or location....">
                 </div>
 
-                <div class="select-option">
-                    <label for="role"> locatiom</label>
-                    <select id="role">
-                        <option>All Locations</option>
-                        <option>Bengkok</option>
-                        <option>Phuket</option>
-                        <option>Chnag mai</option>
-                        <option>Pia</option>
-                        <option> Krabi</option>
+                <div class="select-containers">
 
-                    </select>
+                    <div class="select-option">
+                        <label for="role"> locatiom</label>
+                        <select id="role">
+                            <option>All Locations</option>
+                            <option>Bengkok</option>
+                            <option>Phuket</option>
+                            <option>Chnag mai</option>
+                            <option>Pia</option>
+                            <option> Krabi</option>
+
+                        </select>
+                    </div>
+
+                    <div class="select-option">
+                        <label for="role"> Ratings</label>
+                        <select id="role">
+                            <option>All ratings</option>
+                            <option class="rating-star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+
+                            </option>
+
+
+                        </select>
+                    </div>
+
+                    <div class="select-option">
+                        <label for="status"> Status</label>
+                        <select name="status" id="status">
+                            <option value="all status"> All status</option>
+                            <option value="active">Active</option>
+                            <option value="inactive"> Inactive</option>
+                        </select>
+                    </div>
+
+                    <div class="results">
+                        <span class="body">6 results</span>
+                    </div>
                 </div>
 
-                <div class="select-option">
-                    <label for="role"> Ratings</label>
-                    <select id="role">
-                        <option>All ratings</option>
-                        <option class="rating-star">
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-
-                        </option>
-
-
-                    </select>
-                </div>
-
-                <div class="select-option">
-                    <label for="status"> Status</label>
-                    <select name="status" id="status">
-                        <option value="all status"> All status</option>
-                        <option value="active">Active</option>
-                        <option value="inactive"> Inactive</option>
-                    </select>
-                </div>
-
-                <div class="results">
-                    <span class="body">6 results</span>
-                </div>
             </div>
-            <table class="table">
-                <thead>
-                    <th>Hotel </th>
-                    <th> Location </th>
-                    <th>Contact</th>
-                    <th>Room </th>
-                    <th>Price-Range</th>
-                    <th>Rating </th>
-                    <th>status</th>
-                    <th>actions</th>
+            <div class="table-content">
+                <table class="table">
+                    <thead>
+                        <th>Hotel </th>
+                        <th> Location </th>
+                        <th>Contact</th>
+                        <th>Room </th>
+                        <th>Price-Range</th>
+                        <th>Rating </th>
+                        <th>status</th>
+                        <th>actions</th>
 
-                </thead>
-                <tbody>
-                    <tr class="table-row">
-                        <td>
-                            <div class="hotel">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-hotel"></i>
+                    </thead>
+                    <tbody>
+                        <tr class="table-row">
+                            <td>
+                                <div class="hotel">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-hotel"></i>
+                                    </div>
+                                    <strong class="text">Grand horizon hotel</strong>
                                 </div>
-                                <strong class="text">Grand horizon hotel</strong>
-                            </div>
-                        </td>
-                        <td><span class="text"> <i class="fa-solid fa-map-pin"></i>Bengkok</span></td>
-                        <td class="text"> +66 2 123 4567</td>
-                        <td>
-                            <span class="text">   <i class="fa-solid fa-door-open"></i> 250</span>
-                        </td>
-                        <td>
-                            <span class="text">$120 - $800 </span>
-                        </td>
-                        <td class="text">
-                            <i class="fa-solid fa-star" style="color: orange;"></i>
-                            <i class="fa-solid fa-star" style="color: orange;"></i>
-                            <i class="fa-solid fa-star" style="color: orange;"></i>
-                            <i class="fa-solid fa-star" style="color: orange;"></i>
-                        </td>
-                        <td><span class="text" style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 216, 203);"> active</span></td>
+                            </td>
+                            <td><span class="text"> <i class="fa-solid fa-map-pin"></i>Bengkok</span></td>
+                            <td class="text"> +66 2 123 4567</td>
+                            <td>
+                                <span class="text"> <i class="fa-solid fa-door-open"></i> 250</span>
+                            </td>
+                            <td>
+                                <span class="text">$120 - $800 </span>
+                            </td>
+                            <td class="text">
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                            </td>
+                            <td><span class="text"
+                                    style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 216, 203);">
+                                    active</span></td>
 
-                        <td>
-                            <div class="actions text">
-                                <span> <i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
-<tr class="table-row">
-    <td>
-        <div class="hotel">
-            <div class="avatar">
-                <i class="fa-solid fa-umbrella-beach"></i>
+                            <td>
+                                <div class="actions text">
+                                    <span> <i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="table-row">
+                            <td>
+                                <div class="hotel">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-umbrella-beach"></i>
+                                    </div>
+                                    <strong class="text">Oceanview Resort</strong>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-map-pin"></i> Phuket
+                                </span>
+                            </td>
+
+                            <td class="text">+66 7 234 5678</td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-door-open"></i> 180
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">$200 - $1200</span>
+                            </td>
+
+                            <td class="text">
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(225, 242, 228);">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <tr class="table-row">
+                            <td>
+                                <div class="hotel">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-mountain-sun"></i>
+                                    </div>
+                                    <strong class="text">City Comfort Inn</strong>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-map-pin"></i> Chiang Mai
+                                </span>
+                            </td>
+
+                            <td class="text">+66 5 345 6789</td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-door-open"></i> 90
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">$80 - $450</span>
+                            </td>
+
+                            <td class="text">
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: lightgray;"></i>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(225, 242, 228);">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <tr class="table-row">
+                            <td>
+                                <div class="hotel">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-building"></i>
+                                    </div>
+                                    <strong class="text">Heritage Boutique Hotel</strong>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-map-pin"></i> Ayutthaya
+                                </span>
+                            </td>
+
+                            <td class="text">+66 7 456 7890</td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-door-open"></i> 60
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">$100 - $500</span>
+                            </td>
+
+                            <td class="text">
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: lightgray;"></i>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: orangered; padding: 4px; border-radius: 16px; background-color: rgb(255, 240, 220);">
+                                    Pending
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <tr class="table-row">
+                            <td>
+                                <div class="hotel">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-hotel"></i>
+                                    </div>
+                                    <strong class="text">Mountain View Lodge</strong>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-map-pin"></i> Pai
+                                </span>
+                            </td>
+
+                            <td class="text">+66 3 567 8901</td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-door-open"></i> 140
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">$90 - $600</span>
+                            </td>
+
+                            <td class="text">
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: lightgray;"></i>
+                                <i class="fa-solid fa-star" style="color: lightgray;"></i>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: gray; padding: 4px; border-radius: 16px; background-color: rgb(240, 240, 240);">
+                                    Inactive
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <tr class="table-row" style="border-bottom: none !important;">
+                            <td>
+                                <div class="hotel">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-umbrella-beach"></i>
+                                    </div>
+                                    <strong class="text">Riverside Plaza</strong>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-map-pin"></i> Bangkok
+                                </span>
+                            </td>
+
+                            <td class="text">+66 7 678 9012</td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-door-open"></i> 110
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">$150 - $900</span>
+                            </td>
+
+                            <td class="text">
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                                <i class="fa-solid fa-star" style="color: orange;"></i>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(225, 242, 228);">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
             </div>
-            <strong class="text">Oceanview Resort</strong>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-map-pin"></i> Phuket
-        </span>
-    </td>
-
-    <td class="text">+66 7 234 5678</td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-door-open"></i> 180
-        </span>
-    </td>
-
-    <td>
-        <span class="text">$200 - $1200</span>
-    </td>
-
-    <td class="text">
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(225, 242, 228);">
-            Active
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-
-<tr class="table-row">
-    <td>
-        <div class="hotel">
-            <div class="avatar">
-                <i class="fa-solid fa-mountain-sun"></i>
-            </div>
-            <strong class="text">City Comfort Inn</strong>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-map-pin"></i> Chiang Mai
-        </span>
-    </td>
-
-    <td class="text">+66 5 345 6789</td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-door-open"></i> 90
-        </span>
-    </td>
-
-    <td>
-        <span class="text">$80 - $450</span>
-    </td>
-
-    <td class="text">
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: lightgray;"></i>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(225, 242, 228);">
-            Active
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-
-<tr class="table-row">
-    <td>
-        <div class="hotel">
-            <div class="avatar">
-                <i class="fa-solid fa-building"></i>
-            </div>
-            <strong class="text">Heritage Boutique Hotel</strong>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-map-pin"></i> Ayutthaya
-        </span>
-    </td>
-
-    <td class="text">+66 7 456 7890</td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-door-open"></i> 60
-        </span>
-    </td>
-
-    <td>
-        <span class="text">$100 - $500</span>
-    </td>
-
-    <td class="text">
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: lightgray;"></i>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: orangered; padding: 4px; border-radius: 16px; background-color: rgb(255, 240, 220);">
-            Pending
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-
-<tr class="table-row">
-    <td>
-        <div class="hotel">
-            <div class="avatar">
-                <i class="fa-solid fa-hotel"></i>
-            </div>
-            <strong class="text">Mountain View Lodge</strong>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-map-pin"></i> Pai
-        </span>
-    </td>
-
-    <td class="text">+66 3 567 8901</td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-door-open"></i> 140
-        </span>
-    </td>
-
-    <td>
-        <span class="text">$90 - $600</span>
-    </td>
-
-    <td class="text">
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: lightgray;"></i>
-        <i class="fa-solid fa-star" style="color: lightgray;"></i>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: gray; padding: 4px; border-radius: 16px; background-color: rgb(240, 240, 240);">
-            Inactive
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-
-<tr class="table-row" style="border-bottom: none !important;">
-    <td>
-        <div class="hotel">
-            <div class="avatar">
-                <i class="fa-solid fa-umbrella-beach"></i>
-            </div>
-            <strong class="text">Riverside Plaza</strong>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-map-pin"></i> Bangkok
-        </span>
-    </td>
-
-    <td class="text">+66 7 678 9012</td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-door-open"></i> 110
-        </span>
-    </td>
-
-    <td>
-        <span class="text">$150 - $900</span>
-    </td>
-
-    <td class="text">
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-        <i class="fa-solid fa-star" style="color: orange;"></i>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(225, 242, 228);">
-            Active
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-                </tbody>
-            </table>
 
 
         </div>

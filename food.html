@@ -13,7 +13,7 @@
     <!-- <link rel="stylesheet" href="hotel.css"> -->
     <link rel="stylesheet" href="food.css">
 
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/brands.min.css"
@@ -45,7 +45,7 @@
                     <h3 class="menu-title">Main menu</h3>
                     <ul>
 
-                        <li>
+                        <li >
                             <a href="index.html" class="nav-item">
                                 <span class="nav-icon">
                                     <img src="assets/icons/dashboard-icon.svg" width="30px" height="30px">
@@ -176,6 +176,7 @@
                     <img src="assets/icons/search-icon.svg" width="20px" height="20px" alt="">
                     <input type="text" placeholder="Search by names  or location">
                 </div>
+<div class="select-containers">
 
                 <div class="select-option">
                     <label for="role">Cuisine</label>
@@ -209,335 +210,340 @@
                     <span class="body">6 results</span>
                 </div>
             </div>
+</div>
 
-            <table class="table">
-                <thead>
-                    <th>Restaurant</th>
-                    <th> location </th>
-                    <th>contact</th>
-                    <th>Cuisine</th>
-                    <th>opening hours</th>
-                    <th>status </th>
-                    <th>action</th>
-                </thead>
-                <tbody>
-                    <tr class="table-row">
-                        <td>
-                            <div class="food">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-utensils"></i>
+
+            <div class="table-content">
+
+                <table class="table">
+                    <thead>
+                        <th>Restaurant</th>
+                        <th> location </th>
+                        <th>contact</th>
+                        <th>Cuisine</th>
+                        <th>opening hours</th>
+                        <th>status </th>
+                        <th>action</th>
+                    </thead>
+                    <tbody>
+                        <tr class="table-row">
+                            <td>
+                                <div class="food">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-utensils"></i>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column; ">
+                                        <strong class="text">Spice Garden</strong>
+                                        <span class="text-sm">
+                                            5 menu items
+                                        </span>
+                                    </div>
+
                                 </div>
-                                <div style="display: flex; flex-direction: column; ">
-                                      <strong class="text">Spice Garden</strong>
-                                <span class="text-sm">
-                                    5 menu items
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-location-dot"></i> Bangkok
                                 </span>
+                            </td>
+
+                            <td class="text">+66 2 123 4567</td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: #e44d26; padding: 4px 8px; border-radius: 6px; background-color: #fcebea;">
+                                    Thai
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-regular fa-clock"></i> 11:00 AM – 11:00 PM
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
                                 </div>
-                              
-                            </div>
-                        </td>
+                            </td>
+                        </tr>
 
-                        <td>
-                            <span class="text">
-                                <i class="fa-solid fa-location-dot"></i> Bangkok
-                            </span>
-                        </td>
+                        <!-- Row 1: Dragon Palace -->
+                        <tr class="table-row">
+                            <td>
+                                <div class="food">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-utensils"></i>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column;">
+                                        <strong class="text">Dragon Palace</strong>
+                                        <span class="text-sm">3 menu items</span>
+                                    </div>
+                                </div>
+                            </td>
 
-                        <td class="text">+66 2 123 4567</td>
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-location-dot"></i> Bangkok
+                                </span>
+                            </td>
 
-                        <td>
-                            <span class="text"
-                                style="color: #e44d26; padding: 4px 8px; border-radius: 6px; background-color: #fcebea;">
-                                Thai
-                            </span>
-                        </td>
+                            <td class="text">+66 2 234 5678</td>
 
-                        <td>
-                            <span class="text">
-                                <i class="fa-regular fa-clock"></i> 11:00 AM – 11:00 PM
-                            </span>
-                        </td>
+                            <td>
+                                <span class="text"
+                                    style="color: #e44d26; padding: 4px 8px; border-radius: 6px; background-color: #fcebea;">
+                                    Chinese
+                                </span>
+                            </td>
 
-                        <td>
-                            <span class="text"
-                                style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
-                                Active
-                            </span>
-                        </td>
+                            <td>
+                                <span class="text">
+                                    <i class="fa-regular fa-clock"></i> 10:00 AM – 10:00 PM
+                                </span>
+                            </td>
 
-                        <td>
-                            <div class="actions text">
-                                <span><i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
+                            <td>
+                                <span class="text"
+                                    style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+                                    Active
+                                </span>
+                            </td>
 
-                    <!-- Row 1: Dragon Palace -->
-<tr class="table-row">
-    <td>
-        <div class="food">
-            <div class="avatar">
-                <i class="fa-solid fa-utensils"></i>
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <!-- Row 2: La Bella Vita -->
+                        <tr class="table-row">
+                            <td>
+                                <div class="food">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-utensils"></i>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column;">
+                                        <strong class="text">La Bella Vita</strong>
+                                        <span class="text-sm">4 menu items</span>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-location-dot"></i> Phuket
+                                </span>
+                            </td>
+
+                            <td class="text">+66 7 345 6789</td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: #37834a; padding: 4px 8px; border-radius: 6px; background-color: #e9f5eb;">
+                                    Italian
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-regular fa-clock"></i> 6:00 PM – 11:00 PM
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <!-- Row 3: The Seafood Harbor -->
+                        <tr class="table-row">
+                            <td>
+                                <div class="food">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-utensils"></i>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column;">
+                                        <strong class="text">The Seafood Harbor</strong>
+                                        <span class="text-sm">3 menu items</span>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-location-dot"></i> Phuket
+                                </span>
+                            </td>
+
+                            <td class="text">+66 7 456 7890</td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: #0077b6; padding: 4px 8px; border-radius: 6px; background-color: #e8f4fb;">
+                                    Seafood
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-regular fa-clock"></i> 11:00 AM – 10:00 PM
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <!-- Row 4: Spice Route -->
+                        <tr class="table-row">
+                            <td>
+                                <div class="food">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-utensils"></i>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column;">
+                                        <strong class="text">Spice Route</strong>
+                                        <span class="text-sm">2 menu items</span>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-location-dot"></i> Chiang Mai
+                                </span>
+                            </td>
+
+                            <td class="text">+66 5 567 8901</td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: #f57c00; padding: 4px 8px; border-radius: 6px; background-color: #fff1e6;">
+                                    Indian
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-regular fa-clock"></i> 12:00 PM – 10:00 PM
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: #666; padding: 4px; border-radius: 16px; background-color: #eeeeee;">
+                                    Inactive
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <!-- Row 5: World Fusion Kitchen -->
+                        <tr class="table-row">
+                            <td>
+                                <div class="food">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-utensils"></i>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column;">
+                                        <strong class="text">World Fusion Kitchen</strong>
+                                        <span class="text-sm">3 menu items</span>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-location-dot"></i> Bangkok
+                                </span>
+                            </td>
+
+                            <td class="text">+66 2 678 9012</td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: #7b1fa2; padding: 4px 8px; border-radius: 6px; background-color: #f3eafa;">
+                                    International
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-regular fa-clock"></i> 7:00 AM – 11:00 PM
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text"
+                                    style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+
+
+                    </tbody>
+                </table>
             </div>
-            <div style="display: flex; flex-direction: column;">
-                <strong class="text">Dragon Palace</strong>
-                <span class="text-sm">3 menu items</span>
-            </div>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-location-dot"></i> Bangkok
-        </span>
-    </td>
-
-    <td class="text">+66 2 234 5678</td>
-
-    <td>
-        <span class="text"
-            style="color: #e44d26; padding: 4px 8px; border-radius: 6px; background-color: #fcebea;">
-            Chinese
-        </span>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-regular fa-clock"></i> 10:00 AM – 10:00 PM
-        </span>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
-            Active
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-
-<!-- Row 2: La Bella Vita -->
-<tr class="table-row">
-    <td>
-        <div class="food">
-            <div class="avatar">
-                <i class="fa-solid fa-utensils"></i>
-            </div>
-            <div style="display: flex; flex-direction: column;">
-                <strong class="text">La Bella Vita</strong>
-                <span class="text-sm">4 menu items</span>
-            </div>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-location-dot"></i> Phuket
-        </span>
-    </td>
-
-    <td class="text">+66 7 345 6789</td>
-
-    <td>
-        <span class="text"
-            style="color: #37834a; padding: 4px 8px; border-radius: 6px; background-color: #e9f5eb;">
-            Italian
-        </span>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-regular fa-clock"></i> 6:00 PM – 11:00 PM
-        </span>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
-            Active
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-
-<!-- Row 3: The Seafood Harbor -->
-<tr class="table-row">
-    <td>
-        <div class="food">
-            <div class="avatar">
-                <i class="fa-solid fa-utensils"></i>
-            </div>
-            <div style="display: flex; flex-direction: column;">
-                <strong class="text">The Seafood Harbor</strong>
-                <span class="text-sm">3 menu items</span>
-            </div>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-location-dot"></i> Phuket
-        </span>
-    </td>
-
-    <td class="text">+66 7 456 7890</td>
-
-    <td>
-        <span class="text"
-            style="color: #0077b6; padding: 4px 8px; border-radius: 6px; background-color: #e8f4fb;">
-            Seafood
-        </span>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-regular fa-clock"></i> 11:00 AM – 10:00 PM
-        </span>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
-            Active
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-
-<!-- Row 4: Spice Route -->
-<tr class="table-row">
-    <td>
-        <div class="food">
-            <div class="avatar">
-                <i class="fa-solid fa-utensils"></i>
-            </div>
-            <div style="display: flex; flex-direction: column;">
-                <strong class="text">Spice Route</strong>
-                <span class="text-sm">2 menu items</span>
-            </div>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-location-dot"></i> Chiang Mai
-        </span>
-    </td>
-
-    <td class="text">+66 5 567 8901</td>
-
-    <td>
-        <span class="text"
-            style="color: #f57c00; padding: 4px 8px; border-radius: 6px; background-color: #fff1e6;">
-            Indian
-        </span>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-regular fa-clock"></i> 12:00 PM – 10:00 PM
-        </span>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: #666; padding: 4px; border-radius: 16px; background-color: #eeeeee;">
-            Inactive
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-
-<!-- Row 5: World Fusion Kitchen -->
-<tr class="table-row">
-    <td>
-        <div class="food">
-            <div class="avatar">
-                <i class="fa-solid fa-utensils"></i>
-            </div>
-            <div style="display: flex; flex-direction: column;">
-                <strong class="text">World Fusion Kitchen</strong>
-                <span class="text-sm">3 menu items</span>
-            </div>
-        </div>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-solid fa-location-dot"></i> Bangkok
-        </span>
-    </td>
-
-    <td class="text">+66 2 678 9012</td>
-
-    <td>
-        <span class="text"
-            style="color: #7b1fa2; padding: 4px 8px; border-radius: 6px; background-color: #f3eafa;">
-            International
-        </span>
-    </td>
-
-    <td>
-        <span class="text">
-            <i class="fa-regular fa-clock"></i> 7:00 AM – 11:00 PM
-        </span>
-    </td>
-
-    <td>
-        <span class="text"
-            style="color: green; padding: 4px; border-radius: 16px; background-color: rgb(211, 235, 216);">
-            Active
-        </span>
-    </td>
-
-    <td>
-        <div class="actions text">
-            <span><i class="fa-solid fa-eye"></i></span>
-            <span><i class="fa-solid fa-pencil"></i></span>
-            <span><i class="fa-solid fa-trash"></i></span>
-        </div>
-    </td>
-</tr>
-
-
-
-                
-                </tbody>
-            </table>
 
     </main>
 
