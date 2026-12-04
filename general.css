@@ -38,6 +38,7 @@ ul {
 li {
     list-style: none;
     height: 44px;
+    padding-top: 8px;
 }
 
 .logo-section {
@@ -216,7 +217,6 @@ hr {
     display: flex;
     align-items: center;
     padding: 20px 24px;
-    border-top: 1px solid #3a3432;
     cursor: pointer;
 }
 
@@ -440,14 +440,24 @@ header{
         display: flex;
         max-width: 990px;
         width: 100%;
-        gap: 10px;
+        gap: 4px;
 
     }
+ .bell-icon{
+    display: none;
+ }
+    
 
     .about {
         display: grid;
         grid-template-columns: 1fr 1fr;
 
+    }
+    .user-profile{
+        padding: 0px;
+    }
+    .search-bar{
+        padding: 0px;
     }
 }
 
@@ -498,10 +508,6 @@ header{
         display: none;
     }
 
-    .bell-icon {
-        display: none;
-    }
-
     .item {
         padding-left: 30px;
     }
@@ -518,10 +524,4 @@ header{
 
     }
 
-}
-
-@media screen and (max-width:360px) {
-    .user-profile {
-        display: none;
-    }
 }

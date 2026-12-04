@@ -176,6 +176,8 @@
                     <img src="assets/icons/search-icon.svg" width="20px" height="20px" alt="">
                     <input type="text" placeholder="Search by names , registration or Driver">
                 </div>
+<div class="select-containers">
+
 
                 <div class="select-option">
                     <label for="role">Vehicle type</label>
@@ -199,342 +201,345 @@
                         <option value="pending"> pending</option>
                     </select>
                 </div>
-
                 <div class="results">
                     <span class="body">12 results</span>
                 </div>
+</div>
+
+
             </div>
+            <div class="table-content">
+                <table class="table">
+                    <thead>
+                        <th>Vehicle</th>
+                        <th> type </th>
+                        <th>registration</th>
+                        <th>capacity</th>
+                        <th>driver</th>
+                        <th>price/day </th>
+                        <th>status</th>
+                        <th>actions</th>
 
-            <table class="table">
-                <thead>
-                    <th>Vehicle</th>
-                    <th> type </th>
-                    <th>registration</th>
-                    <th>capacity</th>
-                    <th>driver</th>
-                    <th>price/day </th>
-                    <th>status</th>
-                    <th>actions</th>
+                    </thead>
+                    <tbody>
 
-                </thead>
-                   <tbody>
-
-                    <tr class="table-row">
-                        <td>
-                            <div class="vehicle">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-car"></i>
+                        <tr class="table-row">
+                            <td>
+                                <div class="vehicle">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-car"></i>
+                                    </div>
+                                    <strong class="text">Toyota Camry 2023</strong>
                                 </div>
-                                <strong class="text">Toyota Camry 2023</strong>
-                            </div>
-                        </td>
-                        <td><span class="sedan  text">Sedan</span></td>
-                        <td class="text"> ABC-1234</td>
-                        <td>
-                            <span class="text"><i class="fa-solid fa-users"></i> 4</span>
-                        </td>
-                        <td>
-                            <span class="text">Michael Chen </span>
-                        </td>
-                        <td class="text" style="color: green;">$85</td>
-                        <td><span class="text unavailable"> unavailable</span></td>
+                            </td>
+                            <td><span class="sedan  text">Sedan</span></td>
+                            <td class="text"> ABC-1234</td>
+                            <td>
+                                <span class="text"><i class="fa-solid fa-users"></i> 4</span>
+                            </td>
+                            <td>
+                                <span class="text">Michael Chen </span>
+                            </td>
+                            <td class="text" style="color: green;">$85</td>
+                            <td><span class="text unavailable"> unavailable</span></td>
 
-                        <td>
-                            <div class="actions text">
-                                <span> <i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
-
-                    <tr class="table-row">
-                        <td>
-                            <div class="vehicle">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-van-shuttle"></i>
+                            <td>
+                                <div class="actions text">
+                                    <span> <i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
                                 </div>
-                                <strong class="text">Toyota HiAce</strong>
-                            </div>
-                        </td>
+                            </td>
+                        </tr>
 
-                        <td><span class="van text">Van</span></td>
-
-                        <td class="text">DEF-5678</td>
-
-                        <td>
-                            <span class="text">
-                                <i class="fa-solid fa-users"></i> 12
-                            </span>
-                        </td>
-
-                        <td>
-                            <span class="text">Daniel Lee</span>
-                        </td>
-
-                        <td>
-                            <span class="text" style="color: green;">$150</span>
-                        </td>
-
-                        <td>
-                            <span class="text available">Available</span>
-                        </td>
-
-                        <td>
-                            <div class="actions text">
-                                <span><i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
-
-                    <tr class="table-row">
-                        <td>
-                            <div class="vehicle">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-car"></i>
+                        <tr class="table-row">
+                            <td>
+                                <div class="vehicle">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-van-shuttle"></i>
+                                    </div>
+                                    <strong class="text">Toyota HiAce</strong>
                                 </div>
-                                <strong class="text">Mercedes-Benz S-Class</strong>
-                            </div>
-                        </td>
+                            </td>
 
-                        <td><span class="sedan text">Sedan</span></td>
+                            <td><span class="van text">Van</span></td>
 
-                        <td class="text">GHI-9012</td>
+                            <td class="text">DEF-5678</td>
 
-                        <td>
-                            <span class="text">
-                                <i class="fa-solid fa-users"></i> 4
-                            </span>
-                        </td>
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-users"></i> 12
+                                </span>
+                            </td>
 
-                        <td>
-                            <span class="text">James Wilson</span>
-                        </td>
+                            <td>
+                                <span class="text">Daniel Lee</span>
+                            </td>
 
-                        <td>
-                            <span class="text" style="color: green;">$250</span>
-                        </td>
+                            <td>
+                                <span class="text" style="color: green;">$150</span>
+                            </td>
 
-                        <td>
-                            <span class="text unavailable">Unavailable</span>
-                        </td>
+                            <td>
+                                <span class="text available">Available</span>
+                            </td>
 
-                        <td>
-                            <div class="actions text">
-                                <span><i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
-
-                    <tr class="table-row">
-                        <td>
-                            <div class="vehicle">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-bus"></i>
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
                                 </div>
-                                <strong class="text">Mitsubishi Rosa</strong>
-                            </div>
-                        </td>
+                            </td>
+                        </tr>
 
-                        <td><span class="minibus text">Minibus</span></td>
-
-                        <td class="text">JKL-3456</td>
-
-                        <td>
-                            <span class="text">
-                                <i class="fa-solid fa-users"></i> 26
-                            </span>
-                        </td>
-
-                        <td>
-                            <span class="text">Robert Kim</span>
-                        </td>
-
-                        <td>
-                            <span class="text" style="color: green;">$300</span>
-                        </td>
-
-                        <td>
-                            <span class="text available">Available</span>
-                        </td>
-
-                        <td>
-                            <div class="actions text">
-                                <span><i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
-
-                    <tr class="table-row">
-                        <td>
-                            <div class="vehicle">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-car"></i>
+                        <tr class="table-row">
+                            <td>
+                                <div class="vehicle">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-car"></i>
+                                    </div>
+                                    <strong class="text">Mercedes-Benz S-Class</strong>
                                 </div>
-                                <strong class="text">Toyota Land Cruiser</strong>
-                            </div>
-                        </td>
+                            </td>
 
-                        <td><span class="suv text">SUV</span></td>
+                            <td><span class="sedan text">Sedan</span></td>
 
-                        <td class="text">MNO-7890</td>
+                            <td class="text">GHI-9012</td>
 
-                        <td>
-                            <span class="text">
-                                <i class="fa-solid fa-users"></i> 8
-                            </span>
-                        </td>
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-users"></i> 4
+                                </span>
+                            </td>
 
-                        <td>
-                            <span class="text">David Martinez</span>
-                        </td>
+                            <td>
+                                <span class="text">James Wilson</span>
+                            </td>
 
-                        <td>
-                            <span class="text" style="color: green;">$200</span>
-                        </td>
+                            <td>
+                                <span class="text" style="color: green;">$250</span>
+                            </td>
 
-                        <td>
-                            <span class="text available">Available</span>
-                        </td>
+                            <td>
+                                <span class="text unavailable">Unavailable</span>
+                            </td>
 
-                        <td>
-                            <div class="actions text">
-                                <span><i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
-
-                    <tr class="table-row">
-                        <td>
-                            <div class="vehicle">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-bus"></i>
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
                                 </div>
-                                <strong class="text ">Baiyun Tour Bus</strong>
-                            </div>
-                        </td>
+                            </td>
+                        </tr>
 
-                        <td><span class="minibus text">Bus</span></td>
-
-                        <td class="text">PQR-1234</td>
-
-                        <td>
-                            <span class="text">
-                                <i class="fa-solid fa-users"></i> 50
-                            </span>
-                        </td>
-
-                        <td>
-                            <span class="text">Sarah Johnson</span>
-                        </td>
-
-                        <td>
-                            <span class="text" style="color: green;">$500</span>
-                        </td>
-
-                        <td>
-                            <span class="text pending">Pending</span>
-                        </td>
-
-                        <td>
-                            <div class="actions text">
-                                <span><i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
-
-                    <tr class="table-row">
-                        <td>
-                            <div class="vehicle">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-truck-pickup"></i>
+                        <tr class="table-row">
+                            <td>
+                                <div class="vehicle">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-bus"></i>
+                                    </div>
+                                    <strong class="text">Mitsubishi Rosa</strong>
                                 </div>
-                                <strong class="text">Classic Tuk-Tuk</strong>
-                            </div>
-                        </td>
+                            </td>
 
-                        <td><span class="tuk-tuk text">Tuk-Tuk</span></td>
+                            <td><span class="minibus text">Minibus</span></td>
 
-                        <td class="text">STU-5678</td>
+                            <td class="text">JKL-3456</td>
 
-                        <td>
-                            <span class="text">
-                                <i class="fa-solid fa-users"></i> 3
-                            </span>
-                        </td>
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-users"></i> 26
+                                </span>
+                            </td>
 
-                        <td>
-                            <span class="text">Emily Davis</span>
-                        </td>
+                            <td>
+                                <span class="text">Robert Kim</span>
+                            </td>
 
-                        <td>
-                            <span class="text" style="color: green;">$40</span>
-                        </td>
+                            <td>
+                                <span class="text" style="color: green;">$300</span>
+                            </td>
 
-                        <td>
-                            <span class="text available">Available</span>
-                        </td>
+                            <td>
+                                <span class="text available">Available</span>
+                            </td>
 
-                        <td>
-                            <div class="actions text">
-                                <span><i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
-                    <tr class="table-row">
-                        <td>
-                            <div class="vehicle">
-                                <div class="avatar">
-                                    <i class="fa-solid fa-bus"></i>
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
                                 </div>
-                                <strong class="text">Honda Odyssey</strong>
-                            </div>
-                        </td>
+                            </td>
+                        </tr>
 
-                        <td><span class="minibus text">bus</span></td>
+                        <tr class="table-row">
+                            <td>
+                                <div class="vehicle">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-car"></i>
+                                    </div>
+                                    <strong class="text">Toyota Land Cruiser</strong>
+                                </div>
+                            </td>
 
-                        <td class="text">VWX-9012</td>
+                            <td><span class="suv text">SUV</span></td>
 
-                        <td>
-                            <span class="text">
-                                <i class="fa-solid fa-users"></i> 8
-                            </span>
-                        </td>
+                            <td class="text">MNO-7890</td>
 
-                        <td>
-                            <span class="text">Amanda Wilson</span>
-                        </td>
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-users"></i> 8
+                                </span>
+                            </td>
 
-                        <td>
-                            <span class="text" style="color: green;">$300</span>
-                        </td>
+                            <td>
+                                <span class="text">David Martinez</span>
+                            </td>
 
-                        <td>
-                            <span class="text unavailable">unavailable</span>
-                        </td>
+                            <td>
+                                <span class="text" style="color: green;">$200</span>
+                            </td>
 
-                        <td>
-                            <div class="actions text">
-                                <span><i class="fa-solid fa-eye"></i></span>
-                                <span><i class="fa-solid fa-pencil"></i></span>
-                                <span><i class="fa-solid fa-trash"></i></span>
-                            </div>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
+                            <td>
+                                <span class="text available">Available</span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="table-row">
+                            <td>
+                                <div class="vehicle">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-bus"></i>
+                                    </div>
+                                    <strong class="text ">Baiyun Tour Bus</strong>
+                                </div>
+                            </td>
+
+                            <td><span class="minibus text">Bus</span></td>
+
+                            <td class="text">PQR-1234</td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-users"></i> 50
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">Sarah Johnson</span>
+                            </td>
+
+                            <td>
+                                <span class="text" style="color: green;">$500</span>
+                            </td>
+
+                            <td>
+                                <span class="text pending">Pending</span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="table-row">
+                            <td>
+                                <div class="vehicle">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-truck-pickup"></i>
+                                    </div>
+                                    <strong class="text">Classic Tuk-Tuk</strong>
+                                </div>
+                            </td>
+
+                            <td><span class="tuk-tuk text">Tuk-Tuk</span></td>
+
+                            <td class="text">STU-5678</td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-users"></i> 3
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">Emily Davis</span>
+                            </td>
+
+                            <td>
+                                <span class="text" style="color: green;">$40</span>
+                            </td>
+
+                            <td>
+                                <span class="text available">Available</span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="table-row">
+                            <td>
+                                <div class="vehicle">
+                                    <div class="avatar">
+                                        <i class="fa-solid fa-bus"></i>
+                                    </div>
+                                    <strong class="text">Honda Odyssey</strong>
+                                </div>
+                            </td>
+
+                            <td><span class="minibus text">bus</span></td>
+
+                            <td class="text">VWX-9012</td>
+
+                            <td>
+                                <span class="text">
+                                    <i class="fa-solid fa-users"></i> 8
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="text">Amanda Wilson</span>
+                            </td>
+
+                            <td>
+                                <span class="text" style="color: green;">$300</span>
+                            </td>
+
+                            <td>
+                                <span class="text unavailable">unavailable</span>
+                            </td>
+
+                            <td>
+                                <div class="actions text">
+                                    <span><i class="fa-solid fa-eye"></i></span>
+                                    <span><i class="fa-solid fa-pencil"></i></span>
+                                    <span><i class="fa-solid fa-trash"></i></span>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
 
         </div>
     </main>

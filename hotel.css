@@ -4,6 +4,7 @@ main {
 
 .section-head {
     display: flex;
+        flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     /* margin: 20px; */
@@ -16,7 +17,8 @@ main {
     display: flex;
     align-items: center;
     cursor: pointer;
-    height: 40px;
+    /* height: 40px; */
+height: 35px;
     outline: none;
     border: 1px solid;
     background-color: blue;
@@ -72,7 +74,8 @@ main {
     border-radius: 10px;
     height: 40px;
     gap: 10px;
-
+    width: 100%;
+    max-width: 350px;
 }
 
 .find-out input {
@@ -166,10 +169,11 @@ main {
     border-radius: 30px;
     border-collapse: separate;
     /* margin: 0px 0px 20px 20px; */
-    overflow-x:scroll ;
+    overflow-x: scroll;
 
 }
-thead th{
+
+thead th {
     border-bottom: 2px solid rgb(223, 222, 222);
     height: 56px;
     padding: 0 20px;
@@ -196,12 +200,14 @@ thead th{
     border-bottom: 1px solid #c0bebe;
 
 }
-.table-row{
+
+.table-row {
     /* background-color: #222222; */
     border-bottom: 1px solid rgb(236, 226, 226);
 }
-.table-row:hover{
-    background-color:  #f8f4f4;
+
+.table-row:hover {
+    background-color: #f8f4f4;
 }
 
 
@@ -241,6 +247,7 @@ thead th{
     color: red;
 
 }
+
 .text {
     /* background: #ffffff; */
     width: 100%;
@@ -255,9 +262,10 @@ thead th{
     font-size: 14px;
 }
 
-.fa-mountain-sun{
+.fa-mountain-sun {
     color: rgb(77, 77, 63);
 }
+
 .actions {
     display: flex;
     align-items: center;
@@ -267,7 +275,8 @@ thead th{
     font-size: 14px;
 
 }
-.actions span{
+
+.actions span {
     border-radius: 50%;
     padding: 6px;
 }
@@ -291,3 +300,101 @@ thead th{
     color: red;
 }
 
+.table-content {
+    overflow-x: auto;
+}
+
+.select-containers {
+    display: flex !important;
+    gap: 20px;
+    padding: 0px 20px;
+}
+
+@media screen and (max-width: 576px) {
+    .add-staff button {
+        width: 100%;
+        font-size: 10px;
+        padding: 10px 10px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .search-section {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        border-radius: 8px;  
+           padding: 2px;
+
+    }
+
+    .select-containers {
+        padding: 0px;
+        padding-left: 0px;
+        gap: 14px;
+        border-radius: 8px;
+        display: flex;
+        /* flex-wrap: wrap; */
+    }
+
+    .section-head {
+        padding-bottom: 0px;
+    }
+}
+
+@media screen and (max-width:760px) {
+    .search-section {
+        display: grid;
+        grid-template-columns: 1fr;
+        /* grid-template-rows: 1fr  1fr; */
+        gap: 20px;
+    }
+     .search-section{
+        border-radius: 8px;
+        padding: 5px;
+         margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    .staff-details h1 {
+        font-size: 16px;
+    }
+    
+
+
+}
+
+@media screen and (max-width:576px) {
+    .search-section {
+        gap: 0px;
+    }
+
+    .select-containers {
+        display: block;
+        padding: 0px;
+    }
+
+    .select-option {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        gap: 0px;
+        width: 100%;
+        /* max-width: 250px; */
+        /* width: 100px; */
+    }
+
+    .add-staff button {
+        width: 100%;
+        font-size: 10px;
+        padding: 10px 10px;
+    }
+
+    .header-user-info h4,
+    p {
+        display: none;
+    }
+
+    .user-logo {
+        margin: 0px;
+    }
+
+}
